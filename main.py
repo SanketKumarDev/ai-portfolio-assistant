@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field, field_validator
 from ai import KNOWLEDGE, RESUME, ROOT, UNAVAILABLE, Assistant
 from documents import MAX_BYTES, MAX_CHARS, read_document
 from guardrails import REDIRECT, check_job, in_scope, request_limit
-from portfolio import PATH, catalog, evidence, load_portfolio, project_names
+from portfolio import PATH, PROJECT_ALIASES, catalog, evidence, load_portfolio, project_names
 
 WEB = ROOT / "web"
 PUBLIC_RESUME = ROOT / "public_resume.pdf"
@@ -124,7 +124,7 @@ def error_details(error):
 async def chat_events(request, version):
     portfolio = load_portfolio()
     topics = catalog(portfolio)
-    projects = [*project_names(portfolio), "chat app", "chat application"]
+    projects = [*project_names(portfolio), *PROJECT_ALIASES]
     previous = [
         m.content for m in request.history
         if m.role == "user" and in_scope(m.content, topics=topics, projects=projects)

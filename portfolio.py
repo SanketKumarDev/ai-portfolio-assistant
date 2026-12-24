@@ -7,8 +7,10 @@ from urllib.parse import urlsplit
 from pydantic import BaseModel, Field, field_validator
 
 PATH = Path(__file__).with_name("portfolio.json")
+PROJECT_ALIASES = {"AI Portfolio Assistant": "Sanket AI", "this portfolio": "Sanket AI"}
 SKILLS = {
     "LLMs": ("LLM", "large language model", "large language models"),
+    "Response streaming": ("streaming", "streaming responses", "token streaming"),
     "RAG": ("retrieval augmented generation", "retrieval-augmented generation"),
     "NLP": ("natural language processing",),
     "Embeddings": ("embedding",),
@@ -163,8 +165,7 @@ def evidence(portfolio, resume, request):
         relevant = resume.ai_skills if ai_only else resume.skills + resume.ai_skills
         wanted = matched(" ".join(relevant), skills)
     selected = {name for name in project_names(portfolio) if mentions(q, name)}
-    if re.search(r"\bchat (?:app|application|project)\b", q, re.I):
-        selected.update(p.name for p in portfolio.projects if "Chat" in p.name)
+    selected.update(name for alias, name in PROJECT_ALIASES.items() if mentions(q, alias))
     projects = bool(selected or re.search(r"\b(?:projects?|repositories|repos?|github|portfolio|built)\b", q, re.I))
     if not (projects or wanted or (role and request.job_description)):
         return {}

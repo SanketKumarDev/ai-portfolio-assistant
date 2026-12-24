@@ -1,6 +1,6 @@
 {
   "name": "Sanket Kumar",
-  "title": "Full Stack Developer",
+  "title": "AI Engineer · Full Stack",
   "location": "Ranchi, Jharkhand, India",
   "github": "https://github.com/SanketKumarDev",
   "avatar": "https://avatars.githubusercontent.com/u/141023706?s=96&v=4",
@@ -8,18 +8,19 @@
   "email": "kumarsanket520@gmail.com",
   "phone": "+91 9771614499",
   "meeting": "",
-  "about": "Sanket Kumar is an MCA graduate based in Ranchi, India. He builds full-stack applications with React, Node.js, Express and MongoDB. He also uses Python and FastAPI to build AI systems that retrieve and cite information from documents.",
+  "about": "Sanket Kumar is an MCA graduate based in Ranchi, India. He builds AI applications with Python and FastAPI. His work includes hybrid document search, citation checks and streaming LLM responses. He also builds full-stack web applications with React, Node.js, Express and MongoDB.",
   "availability": "",
-  "career_goals": "Sanket is looking for an entry-level Software Developer or Full Stack Developer role.",
+  "career_goals": "Sanket is looking for an entry-level AI Engineer or Generative AI Developer role. He is also open to full-stack roles that involve building AI applications.",
   "achievements": [
-    "Built a hybrid search pipeline with ranking and citation checks for document answers.",
-    "Implemented developer profiles, posts, comments and follows in DevConnect.",
-    "Built one-to-one messaging with online presence and live typing indicators."
+    "Combined keyword and vector search in AskMyTechDocs and checked generated citations against retrieved passages.",
+    "Built Sanket AI to answer recruiter questions and link job requirements to specific files in his GitHub projects.",
+    "Implemented authenticated profiles, posts, comments and follows in DevConnect."
   ],
   "interview_answers": {
     "How does he reduce hallucinations?": "In AskMyTechDocs, Sanket checks that answers include citations and validates their grounding against the retrieved documents.",
     "What is he learning?": "Sanket is exploring hybrid retrieval, vector search and tools for language models.",
-    "Why should we hire Sanket?": "His projects cover frontend, backend and AI features. He built a document search system with citations, a developer network with authenticated routes, and a real-time messaging app."
+    "Why should we hire Sanket?": "He can build an AI feature from document processing through to a web interface. AskMyTechDocs demonstrates retrieval and citation checks, Sanket AI demonstrates streaming and skill matching, and DevConnect shows full-stack development.",
+    "How does Sanket AI work?": "The assistant sends structured résumé and portfolio data to a Groq-hosted model. FastAPI streams the answer, and Python matches skills to a maintained list of projects and source links. AskMyTechDocs is the separate project that uses RAG."
   },
   "projects": [
     {
@@ -62,6 +63,40 @@
       }
     },
     {
+      "name": "Sanket AI",
+      "description": "An interactive portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
+      "github": "https://github.com/SanketKumarDev/ai-portfolio-assistant",
+      "revision": "3acc4a8a07837a0563c45c7ed6587f2757624836",
+      "skills": {
+        "Python": "Matches requested skills to project records and builds links to the relevant code.",
+        "FastAPI": "Serves the portfolio and streams newline-delimited JSON from the chat endpoint.",
+        "Groq": "Calls the Groq API asynchronously and forwards new text as it arrives.",
+        "LLMs": "Provides the model with structured candidate data, screened questions and job requirements.",
+        "Prompt engineering": "Defines the assistant’s scope, grounding rules and handling of missing information.",
+        "Pydantic": "Validates questions, history and input lengths before processing chat requests.",
+        "Response streaming": "Decodes the response in the browser and displays each part as it arrives.",
+        "JavaScript": "Manages the conversation, job descriptions and browser-local history.",
+        "Document processing": "Extracts job requirements from PDF, DOCX and UTF-8 text files.",
+        "Input validation": "Screens job descriptions and recruiter questions for instruction overrides and unrelated content.",
+        "Rate limiting": "Limits requests in a rolling time window per client IP within each server process.",
+        "REST APIs": "Exposes the public profile, résumé download and job description upload endpoints."
+      },
+      "source_files": {
+        "Python": "portfolio.py#L154",
+        "FastAPI": "main.py#L158",
+        "Groq": "ai.py#L126",
+        "LLMs": "ai.py#L114",
+        "Prompt engineering": "ai.py#L18",
+        "Pydantic": "main.py#L44",
+        "Response streaming": "web/app.js#L465",
+        "JavaScript": "web/app.js#L516",
+        "Document processing": "documents.py#L37",
+        "Input validation": "guardrails.py#L79",
+        "Rate limiting": "guardrails.py#L134",
+        "REST APIs": "main.py#L79"
+      }
+    },
+    {
       "name": "DevConnect",
       "description": "A developer network with profiles, posts, likes, comments and a follow system. The frontend and backend use Vercel and Render.",
       "github": "https://github.com/SanketKumarDev/Dev-Connect",
@@ -86,31 +121,6 @@
         "MongoDB": "backend/models/User.js",
         "JWT": "backend/controllers/auth.controller.js#L5",
         "REST APIs": "backend/routes/post.routes.js"
-      }
-    },
-    {
-      "name": "Real-Time Chat Application",
-      "description": "A messaging app for private conversations, with online status, typing indicators and chat history.",
-      "github": "https://github.com/SanketKumarDev/Real-Time_Chat-Application",
-      "demo": "https://real-time-chat-application-ans0.onrender.com/",
-      "revision": "dd3c0af6c38c6e528933e1ed60d16edf7ef7db9d",
-      "skills": {
-        "Socket.io": "Handles private messages, typing indicators and online presence.",
-        "Docker": "Runs the messaging service and MongoDB together using Docker Compose.",
-        "WebSockets": "Support real-time connections through Socket.io.",
-        "Node.js": "Processes asynchronous events for connected users.",
-        "Express.js": "Serves the chat application and its HTTP routes.",
-        "MongoDB": "Stores conversations for later retrieval.",
-        "JavaScript": "Connects browser events to real-time messaging."
-      },
-      "source_files": {
-        "Socket.io": "server.js#L119",
-        "Docker": "docker-compose.yml",
-        "WebSockets": "server.js#L174",
-        "Node.js": "server.js#L119",
-        "Express.js": "server.js#L1",
-        "MongoDB": "models/Message.js#L1",
-        "JavaScript": "public/js/main.js"
       }
     }
   ]
