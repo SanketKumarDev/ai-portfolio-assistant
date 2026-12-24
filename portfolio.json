@@ -1,0 +1,117 @@
+{
+  "name": "Sanket Kumar",
+  "title": "Full Stack Developer",
+  "location": "Ranchi, Jharkhand, India",
+  "github": "https://github.com/SanketKumarDev",
+  "avatar": "https://avatars.githubusercontent.com/u/141023706?s=96&v=4",
+  "linkedin": "https://www.linkedin.com/in/sanket-kumar-dev/",
+  "email": "kumarsanket520@gmail.com",
+  "phone": "+91 9771614499",
+  "meeting": "",
+  "about": "Sanket Kumar is an MCA graduate based in Ranchi, India. He builds full-stack applications with React, Node.js, Express and MongoDB. He also uses Python and FastAPI to build AI systems that retrieve and cite information from documents.",
+  "availability": "",
+  "career_goals": "Sanket is looking for an entry-level Software Developer or Full Stack Developer role.",
+  "achievements": [
+    "Built a hybrid search pipeline with ranking and citation checks for document answers.",
+    "Implemented developer profiles, posts, comments and follows in DevConnect.",
+    "Built one-to-one messaging with online presence and live typing indicators."
+  ],
+  "interview_answers": {
+    "How does he reduce hallucinations?": "In AskMyTechDocs, Sanket checks that answers include citations and validates their grounding against the retrieved documents.",
+    "What is he learning?": "Sanket is exploring hybrid retrieval, vector search and tools for language models.",
+    "Why should we hire Sanket?": "His projects cover frontend, backend and AI features. He built a document search system with citations, a developer network with authenticated routes, and a real-time messaging app."
+  },
+  "projects": [
+    {
+      "name": "AskMyTechDocs",
+      "description": "Answers questions about PDFs and text files using hybrid retrieval, reranking and citations to the source documents.",
+      "github": "https://github.com/SanketKumarDev/production-rag-document-qa",
+      "revision": "0ea1bc69e6fd98997a6b83d47db5dc986833a725",
+      "skills": {
+        "Python": "Implements document ingestion and the question-answering pipeline.",
+        "FastAPI": "Exposes the /ask endpoint for document questions.",
+        "RAG": "Retrieves relevant passages and checks that answers cite their sources.",
+        "FAISS": "Searches document embeddings by vector similarity.",
+        "Embeddings": "Indexes document vectors for semantic search with FAISS.",
+        "Docker": "Defines API and frontend services with Docker Compose.",
+        "BM25": "Retrieves passages by keyword relevance.",
+        "Hybrid search": "Combines keyword and vector rankings with Reciprocal Rank Fusion.",
+        "Sentence Transformers": "Provides models for semantic document retrieval.",
+        "Cross-Encoder": "Reranks retrieved passages before generation.",
+        "Ollama": "Runs the language model locally.",
+        "LLMs": "Generates answers using retrieved document passages.",
+        "Streamlit": "Provides the interactive document Q&A interface.",
+        "GitHub Actions": "Runs lint and test checks in the CI pipeline.",
+        "Automated testing": "Tests retrieval, ranking and citation behavior."
+      },
+      "source_files": {
+        "Python": "app/core/rag_system.py",
+        "FastAPI": "app/api/routes.py#L23",
+        "RAG": "app/core/rag_system.py",
+        "FAISS": "app/retrieval/vector_store.py#L22",
+        "Embeddings": "app/retrieval/vector_store.py#L22",
+        "Docker": "docker-compose.yml",
+        "BM25": "app/retrieval/bm25.py#L19",
+        "Hybrid search": "app/retrieval/hybrid.py#L20",
+        "Cross-Encoder": "app/retrieval/reranker.py#L7",
+        "Ollama": "app/generation/ollama_client.py#L21",
+        "LLMs": "app/generation/ollama_client.py",
+        "Streamlit": "frontend/streamlit_app.py",
+        "GitHub Actions": ".github/workflows/ci.yml",
+        "Automated testing": "tests/test_citations.py"
+      }
+    },
+    {
+      "name": "DevConnect",
+      "description": "A developer network with profiles, posts, likes, comments and a follow system. The frontend and backend use Vercel and Render.",
+      "github": "https://github.com/SanketKumarDev/Dev-Connect",
+      "demo": "https://dev-connect-six-sepia.vercel.app/",
+      "revision": "f64c961790a74737c4034a816e9055285f486905",
+      "skills": {
+        "React": "Builds the profile, feed and post interfaces.",
+        "JavaScript": "Implements client interactions and API handlers.",
+        "Node.js": "Runs backend services for the social platform.",
+        "Express.js": "Routes requests to authentication, profile and post handlers.",
+        "MongoDB": "Stores user profiles, posts and interactions.",
+        "JWT": "Signs tokens for authenticated sessions and protected routes.",
+        "REST APIs": "Serves profile, post and social actions through HTTP endpoints.",
+        "Vercel": "Hosts the frontend.",
+        "Render": "Hosts the backend."
+      },
+      "source_files": {
+        "React": "frontend/src/App.jsx#L1",
+        "JavaScript": "frontend/src/components/posts/PostCard.jsx",
+        "Node.js": "backend/server.js",
+        "Express.js": "backend/server.js#L1",
+        "MongoDB": "backend/models/User.js",
+        "JWT": "backend/controllers/auth.controller.js#L5",
+        "REST APIs": "backend/routes/post.routes.js"
+      }
+    },
+    {
+      "name": "Real-Time Chat Application",
+      "description": "A messaging app for private conversations, with online status, typing indicators and chat history.",
+      "github": "https://github.com/SanketKumarDev/Real-Time_Chat-Application",
+      "demo": "https://real-time-chat-application-ans0.onrender.com/",
+      "revision": "dd3c0af6c38c6e528933e1ed60d16edf7ef7db9d",
+      "skills": {
+        "Socket.io": "Handles private messages, typing indicators and online presence.",
+        "Docker": "Runs the messaging service and MongoDB together using Docker Compose.",
+        "WebSockets": "Support real-time connections through Socket.io.",
+        "Node.js": "Processes asynchronous events for connected users.",
+        "Express.js": "Serves the chat application and its HTTP routes.",
+        "MongoDB": "Stores conversations for later retrieval.",
+        "JavaScript": "Connects browser events to real-time messaging."
+      },
+      "source_files": {
+        "Socket.io": "server.js#L119",
+        "Docker": "docker-compose.yml",
+        "WebSockets": "server.js#L174",
+        "Node.js": "server.js#L119",
+        "Express.js": "server.js#L1",
+        "MongoDB": "models/Message.js#L1",
+        "JavaScript": "public/js/main.js"
+      }
+    }
+  ]
+}

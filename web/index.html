@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sanket Kumar · Interactive Portfolio</title>
+  <link rel="icon" href="/static/assets/logo.svg">
+  <link rel="preload" href="/static/assets/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/icons.js"></script>
+  <script defer src="/static/portfolio.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <button id="scrim" tabindex="-1" aria-label="Close chat history"></button>
+  <aside id="sidebar" aria-label="Chat history">
+    <div class="brand-line">
+      <div class="brand"><img src="/static/assets/logo.svg" width="33" height="33" alt="">Sanket<span>AI</span></div>
+      <button class="icon-button" id="collapse" data-icon="panel" aria-label="Close sidebar" title="Close sidebar"></button>
+    </div>
+    <button id="new-chat" class="primary" data-icon="plus">New chat</button>
+    <label class="search" data-icon="search" data-size="18">
+      <input id="search" type="search" placeholder="Search chats" aria-label="Search chats">
+      <kbd>Ctrl K</kbd>
+    </label>
+    <div class="history-heading">Chat history</div>
+    <nav id="history" aria-label="Saved conversations"></nav>
+    <div class="side-bottom">
+      <button id="about" data-icon="help" data-size="19">How it works</button>
+      <div class="owner">
+        <span id="avatar" class="avatar">SK</span>
+        <div class="bio"><strong id="owner-name">Sanket Kumar</strong><span id="title">Full Stack Developer</span></div>
+        <button id="settings" class="icon-button" aria-label="Chat settings" title="Chat settings" data-icon="settings" data-size="18"></button>
+      </div>
+      <div id="social"></div>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <button id="expand" class="icon-button" data-icon="panel" aria-label="Open sidebar" title="Open sidebar"></button>
+      <button id="mode" title="About this assistant" hidden><span class="dot"></span><span id="mode-name"></span></button>
+      <div class="top-right">
+        <a class="secondary" id="download" data-icon="file" data-size="17" href="/api/resume" download hidden><span><span class="wide">Download </span>resume</span></a>
+        <button id="contact" class="primary" data-icon="mail" data-size="17">Contact</button>
+        <button id="theme" class="icon-button" data-icon="moon" aria-label="Use dark theme"></button>
+        <button id="mobile-new" class="icon-button" data-icon="plus" aria-label="New chat"></button>
+      </div>
+    </header>
+    <div id="workspace">
+      <section id="intro">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 210 122" fill="none">
+            <path fill="#23B496" d="M31 64Q33 54 41 52Q33 50 31 40Q29 50 21 52Q29 54 31 64"/>
+            <path fill="#FFC365" d="M177 40Q179 27 190 25Q179 23 177 10Q175 23 164 25Q175 27 177 40"/>
+            <path fill="#63D8BE" d="M171 95Q172 86 179 85Q172 83 171 75Q169 83 162 85Q169 87 171 95"/>
+            <circle fill="#84E4CA" cx="52" cy="15" r="3"/><circle fill="#FFC565" cx="44" cy="94" r="2.6"/>
+          </svg>
+          <img src="/static/assets/mascot.png" width="108" height="108" alt="">
+        </div>
+        <h1>Hi, I’m <span>Sanket’s AI</span></h1>
+        <p>Explore his full-stack and AI projects, skills, and fit for your role.</p>
+      </section>
+      <section id="messages" aria-label="Conversation" tabindex="0" hidden></section>
+      <div class="composer-area">
+        <form id="composer">
+          <div id="attachments" hidden></div>
+          <textarea id="question" aria-label="Message" rows="1" maxlength="6000" placeholder="Ask anything about Sanket…"></textarea>
+          <div class="tools">
+            <button class="secondary" type="button" id="job" data-icon="briefcase" data-size="17"><span><span class="wide">Add </span>job description</span></button>
+            <button type="submit" id="send" aria-label="Send message" title="Send message" data-icon="arrow" data-size="23"></button>
+          </div>
+        </form>
+      </div>
+      <section id="prompts" aria-label="Suggested questions">
+        <button data-prompt="Tell me about Sanket"><span data-icon="person"></span>Tell me about<br>Sanket</button>
+        <button data-prompt="Explain his main projects"><span data-icon="folder"></span>Explain his main<br>projects</button>
+        <button data-prompt="What are his top AI skills?"><span data-icon="spark"></span>What are his top<br>AI skills?</button>
+        <button data-role-fit data-prompt="Is Sanket a good fit for my role?"><span data-icon="target"></span>Is he a good fit<br>for my role?</button>
+      </section>
+    </div>
+    <footer id="footnote">Answers are based on Sanket’s resume and projects. Verify important details with him.</footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="modal-top">
+      <h2 id="modal-title"></h2>
+      <button id="close" class="icon-button" aria-label="Close" data-icon="close"></button>
+    </div>
+    <div id="modal-content"></div>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <div class="sr-only" id="announcement" aria-live="polite"></div>
+  <noscript>Please enable JavaScript to use this chat.</noscript>
+</body>
+</html>

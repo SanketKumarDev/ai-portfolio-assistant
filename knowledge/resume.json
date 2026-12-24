@@ -1,0 +1,20 @@
+{
+  "source_sha256": "73339c71ac52af799e340786250732ff3cf26eaa2fc5a2683d44904bc32179a7",
+  "name": "Sanket Kumar",
+  "skills": [
+    "JavaScript", "Python", "Java", "HTML5", "CSS3", "React", "Bootstrap", "Streamlit",
+    "Responsive Design", "Node.js", "Express.js", "FastAPI", "REST APIs", "JWT", "OAuth",
+    "MongoDB", "MySQL", "Git", "GitHub", "GitHub Actions", "Postman", "Socket.io", "Multer",
+    "Cloudinary", "GCP", "Azure", "AWS", "Vercel", "Render", "Netlify", "CRUD Operations",
+    "API Integration", "Real-Time Communication", "MVC Architecture", "Error Handling",
+    "Asynchronous Programming", "Automated testing", "WebSockets"
+  ],
+  "ai_skills": [
+    "Retrieval-Augmented Generation (RAG)", "Hybrid search", "FAISS", "BM25",
+    "Sentence Transformers", "Cross-Encoder", "Ollama", "LLMs"
+  ],
+  "education": [
+    "Master of Computer Applications (MCA), Sona Devi University, 2023–2025, CGPA 7.0",
+    "Bachelor of Commerce (B.Com), Yogoda Satsanga Mahavidyalaya, Ranchi University, 2016–2020"
+  ]
+}
