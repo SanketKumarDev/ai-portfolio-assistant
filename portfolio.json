@@ -66,7 +66,8 @@
       "name": "Sanket AI",
       "description": "An interactive portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
       "github": "https://github.com/SanketKumarDev/ai-portfolio-assistant",
-      "revision": "3acc4a8a07837a0563c45c7ed6587f2757624836",
+      "demo": "https://sanket-ai-zt8e.onrender.com/",
+      "revision": "dc5c8137208447b5b13451d03702fa647b4bb8a2",
       "skills": {
         "Python": "Matches requested skills to project records and builds links to the relevant code.",
         "FastAPI": "Serves the portfolio and streams newline-delimited JSON from the chat endpoint.",
@@ -79,10 +80,11 @@
         "Document processing": "Extracts job requirements from PDF, DOCX and UTF-8 text files.",
         "Input validation": "Screens job descriptions and recruiter questions for instruction overrides and unrelated content.",
         "Rate limiting": "Limits requests in a rolling time window per client IP within each server process.",
-        "REST APIs": "Exposes the public profile, résumé download and job description upload endpoints."
+        "REST APIs": "Exposes the public profile, résumé download and job description upload endpoints.",
+        "Render": "Hosts the FastAPI service and frontend, with a health check on the profile endpoint."
       },
       "source_files": {
-        "Python": "portfolio.py#L154",
+        "Python": "portfolio.py#L156",
         "FastAPI": "main.py#L158",
         "Groq": "ai.py#L126",
         "LLMs": "ai.py#L114",
@@ -93,7 +95,8 @@
         "Document processing": "documents.py#L37",
         "Input validation": "guardrails.py#L79",
         "Rate limiting": "guardrails.py#L134",
-        "REST APIs": "main.py#L79"
+        "REST APIs": "main.py#L79",
+        "Render": "render.yaml#L2"
       }
     },
     {

@@ -1,5 +1,7 @@
 # Sanket AI
 
+[Open Sanket AI](https://sanket-ai-zt8e.onrender.com/)
+
 A recruiter can ask about Sanket Kumar’s work or paste a job description to explore relevant projects. The chat streams answers from Groq. Project cards link skills to specific files in the repositories.
 
 ## Run locally
@@ -36,7 +38,7 @@ When Render reports the service is live, open its HTTPS address and ask about Sa
 
 Edit `portfolio.json` for contact details, project skills, repository revisions and file paths. The app uses `knowledge/resume.json` when the private `my_resume.pdf` is missing or matches the saved fingerprint. When the PDF changes, Groq parses the new text and the server caches the result in memory. Update the JSON separately to keep it current.
 
-The download button serves only `public_resume.pdf`. Both PDFs are ignored by Git. Provide the approved public copy separately on a deployment if you want the button to appear.
+The download button serves only `public_resume.pdf`. This copy is public on GitHub and the live site. Review it before committing any updates. Git ignores the private source `my_resume.pdf`.
 
 ## Privacy
 

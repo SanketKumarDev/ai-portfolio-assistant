@@ -5,7 +5,6 @@
 .env.*
 !.env.example
 my_resume.*
-public_resume.pdf
 web/assets/profile.jpg
 __pycache__/
 *.py[cod]
