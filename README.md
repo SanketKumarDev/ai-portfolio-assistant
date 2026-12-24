@@ -19,6 +19,12 @@ uv run --locked uvicorn main:app --reload
 
 Open [the local portfolio](http://127.0.0.1:8000/). Run `uv run --locked python -m unittest -v` for four checks that need no API key.
 
+## Deploy to Render
+
+[Deploy this repository on Render](https://render.com/deploy?repo=https://github.com/SanketKumarDev/ai-portfolio-assistant) using the included `render.yaml`. The configuration creates one free Python web service in Singapore. Review the plan, enter a dedicated `GROQ_API_KEY` in Render and deploy. Keep the key out of the repository and the frontend.
+
+When Render reports the service is live, open its HTTPS address and ask about Sanket’s education and projects. The profile health check verifies that the app can serve the portfolio. A successful streamed answer verifies the Groq connection.
+
 ## How it works
 
 - `main.py` serves the files in `web/` and the API. The browser sends a question to `POST /chat` with `stream` enabled and reads one JSON event per line.

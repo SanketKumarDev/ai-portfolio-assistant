@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sanket-ai
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: uv sync --locked --no-dev
+    startCommand: uv run --no-sync uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/profile
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
