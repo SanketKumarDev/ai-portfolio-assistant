@@ -1,5 +1,5 @@
 {
-  "source_sha256": "04de3e22932d196733a0b5d6391fbf3c07e4a1e8940b5cc877fdf39ba6f602b2",
+  "source_sha256": "5190e9914ad5af595408e71a8c1fafafa3651c555ae0662f710972edb4fd35e9",
   "name": "Sanket Kumar",
   "skills": [
     "Python",
@@ -26,7 +26,12 @@
     "GitHub Actions",
     "Automated testing",
     "Vercel",
-    "Render"
+    "Render",
+    "Asynchronous Python",
+    "pytest",
+    "CI/CD",
+    "AWS",
+    "GCP"
   ],
   "ai_skills": [
     "Retrieval-Augmented Generation (RAG)",
@@ -40,10 +45,16 @@
     "LLMs",
     "Groq",
     "Prompt engineering",
-    "Response streaming"
+    "Response streaming",
+    "Generative AI",
+    "Semantic search",
+    "RAG evaluation",
+    "Llama 3.2",
+    "Structured JSON output"
   ],
   "education": [
     "Master of Computer Applications (MCA), Sona Devi University, 2023–2025, CGPA 7.0",
     "Bachelor of Commerce (B.Com), Yogoda Satsanga Mahavidyalaya, Ranchi University, 2016–2020"
-  ]
+  ],
+  "summary": "MCA graduate specializing in Generative AI and full-stack development. Built and deployed LLM-powered applications using Python, FastAPI, Groq and Ollama. Hands-on experience with retrieval-augmented generation (RAG), hybrid search, vector embeddings, reranking and response streaming. Experienced in building web applications with React, Node.js and MongoDB."
 }

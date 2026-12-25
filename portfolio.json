@@ -8,21 +8,65 @@
   "email": "kumarsanket520@gmail.com",
   "phone": "+91 9771614499",
   "meeting": "",
-  "about": "Sanket Kumar is an MCA graduate based in Ranchi, India. He builds AI applications with Python and FastAPI. His work includes hybrid document search, citation checks and streaming LLM responses. He also builds full-stack web applications with React, Node.js, Express and MongoDB.",
+  "about": "Sanket Kumar is an MCA graduate in Ranchi, India, specializing in generative AI and full-stack development. He built Sanket AI with FastAPI and Groq and built a document search system with hybrid retrieval, reranking and local inference. He also builds web applications with React, Node.js, Express and MongoDB.",
   "availability": "",
   "career_goals": "Sanket is looking for an entry-level AI Engineer or Generative AI Developer role. He is also open to full-stack roles that involve building AI applications.",
   "achievements": [
-    "Combined keyword and vector search in AskMyTechDocs and checked generated citations against retrieved passages.",
     "Built Sanket AI to answer recruiter questions and link job requirements to specific files in his GitHub projects.",
+    "Combined keyword and vector search in AskMyTechDocs and checked generated citations against retrieved passages.",
     "Implemented authenticated profiles, posts, comments and follows in DevConnect."
   ],
   "interview_answers": {
     "How does he reduce hallucinations?": "In AskMyTechDocs, Sanket checks that answers include citations and validates their grounding against the retrieved documents.",
     "What is he learning?": "Sanket is exploring hybrid retrieval, vector search and tools for language models.",
     "Why should we hire Sanket?": "He can build an AI feature from document processing through to a web interface. AskMyTechDocs demonstrates retrieval and citation checks, Sanket AI demonstrates streaming and skill matching, and DevConnect shows full-stack development.",
-    "How does Sanket AI work?": "The assistant sends structured résumé and portfolio data to a Groq-hosted model. FastAPI streams the answer, and Python matches skills to a maintained list of projects and source links. AskMyTechDocs is the separate project that uses RAG."
+    "How does Sanket AI work?": "The assistant sends structured résumé and portfolio data to a Groq-hosted model. FastAPI streams the answer, and Python matches skills to a maintained list of projects and source links. AskMyTechDocs is the separate project that uses RAG.",
+    "What cloud platforms has he used?": "Sanket deployed Sanket AI on Render and DevConnect on Vercel and Render. His résumé also lists AWS and GCP as skills. The projects listed here do not document a deployment on either service."
   },
   "projects": [
+    {
+      "name": "Sanket AI",
+      "description": "An interactive portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
+      "github": "https://github.com/SanketKumarDev/ai-portfolio-assistant",
+      "demo": "https://sanket-ai-zt8e.onrender.com/",
+      "revision": "dc5c8137208447b5b13451d03702fa647b4bb8a2",
+      "skills": {
+        "Python": "Matches requested skills to project records and builds links to the relevant code.",
+        "FastAPI": "Serves the portfolio and streams newline-delimited JSON from the chat endpoint.",
+        "Groq": "Calls the Groq API asynchronously and forwards new text as it arrives.",
+        "LLMs": "Provides the model with structured candidate data, screened questions and job requirements.",
+        "Prompt engineering": "Defines the assistant’s scope, grounding rules and handling of missing information.",
+        "Pydantic": "Validates questions, history and input lengths before processing chat requests.",
+        "Response streaming": "Decodes the response in the browser and displays each part as it arrives.",
+        "JavaScript": "Manages the conversation, job descriptions and browser-local history.",
+        "Document processing": "Extracts job requirements from PDF, DOCX and UTF-8 text files.",
+        "Input validation": "Screens job descriptions and recruiter questions for instruction overrides and unrelated content.",
+        "Rate limiting": "Limits requests in a rolling time window per client IP within each server process.",
+        "REST APIs": "Exposes the public profile, résumé download and job description upload endpoints.",
+        "Render": "Hosts the FastAPI service and frontend, with a health check on the profile endpoint.",
+        "Asynchronous Python": "Uses asyncio and an asynchronous Groq client to process and stream chat responses.",
+        "Structured JSON output": "Requests JSON from the résumé parser and validates it against a Pydantic model.",
+        "Generative AI": "Generates responses using a language model grounded in résumé and project data."
+      },
+      "source_files": {
+        "Python": "portfolio.py#L156",
+        "FastAPI": "main.py#L158",
+        "Groq": "ai.py#L126",
+        "LLMs": "ai.py#L114",
+        "Prompt engineering": "ai.py#L18",
+        "Pydantic": "main.py#L44",
+        "Response streaming": "web/app.js#L465",
+        "JavaScript": "web/app.js#L516",
+        "Document processing": "documents.py#L37",
+        "Input validation": "guardrails.py#L79",
+        "Rate limiting": "guardrails.py#L134",
+        "REST APIs": "main.py#L79",
+        "Render": "render.yaml#L2",
+        "Asynchronous Python": "ai.py#L74",
+        "Structured JSON output": "ai.py#L103",
+        "Generative AI": "ai.py#L114"
+      }
+    },
     {
       "name": "AskMyTechDocs",
       "description": "Answers questions about PDFs and text files using hybrid retrieval, reranking and citations to the source documents.",
@@ -43,7 +87,11 @@
         "LLMs": "Generates answers using retrieved document passages.",
         "Streamlit": "Provides the interactive document Q&A interface.",
         "GitHub Actions": "Runs lint and test checks in the CI pipeline.",
-        "Automated testing": "Tests retrieval, ranking and citation behavior."
+        "Automated testing": "Checks chunking, rank fusion, retrieval metrics and citation handling in seven tests.",
+        "Semantic search": "Retrieves document passages by similarity between embedding vectors.",
+        "Llama 3.2": "Generates answers locally with the default model served through Ollama.",
+        "RAG evaluation": "Measures retrieval precision at k and mean reciprocal rank on labeled questions.",
+        "pytest": "Runs tests for document chunking, rank fusion, retrieval metrics and citation handling."
       },
       "source_files": {
         "Python": "app/core/rag_system.py",
@@ -59,44 +107,11 @@
         "LLMs": "app/generation/ollama_client.py",
         "Streamlit": "frontend/streamlit_app.py",
         "GitHub Actions": ".github/workflows/ci.yml",
-        "Automated testing": "tests/test_citations.py"
-      }
-    },
-    {
-      "name": "Sanket AI",
-      "description": "An interactive portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
-      "github": "https://github.com/SanketKumarDev/ai-portfolio-assistant",
-      "demo": "https://sanket-ai-zt8e.onrender.com/",
-      "revision": "dc5c8137208447b5b13451d03702fa647b4bb8a2",
-      "skills": {
-        "Python": "Matches requested skills to project records and builds links to the relevant code.",
-        "FastAPI": "Serves the portfolio and streams newline-delimited JSON from the chat endpoint.",
-        "Groq": "Calls the Groq API asynchronously and forwards new text as it arrives.",
-        "LLMs": "Provides the model with structured candidate data, screened questions and job requirements.",
-        "Prompt engineering": "Defines the assistant’s scope, grounding rules and handling of missing information.",
-        "Pydantic": "Validates questions, history and input lengths before processing chat requests.",
-        "Response streaming": "Decodes the response in the browser and displays each part as it arrives.",
-        "JavaScript": "Manages the conversation, job descriptions and browser-local history.",
-        "Document processing": "Extracts job requirements from PDF, DOCX and UTF-8 text files.",
-        "Input validation": "Screens job descriptions and recruiter questions for instruction overrides and unrelated content.",
-        "Rate limiting": "Limits requests in a rolling time window per client IP within each server process.",
-        "REST APIs": "Exposes the public profile, résumé download and job description upload endpoints.",
-        "Render": "Hosts the FastAPI service and frontend, with a health check on the profile endpoint."
-      },
-      "source_files": {
-        "Python": "portfolio.py#L156",
-        "FastAPI": "main.py#L158",
-        "Groq": "ai.py#L126",
-        "LLMs": "ai.py#L114",
-        "Prompt engineering": "ai.py#L18",
-        "Pydantic": "main.py#L44",
-        "Response streaming": "web/app.js#L465",
-        "JavaScript": "web/app.js#L516",
-        "Document processing": "documents.py#L37",
-        "Input validation": "guardrails.py#L79",
-        "Rate limiting": "guardrails.py#L134",
-        "REST APIs": "main.py#L79",
-        "Render": "render.yaml#L2"
+        "Automated testing": "tests/test_citations.py",
+        "Semantic search": "app/retrieval/vector_store.py#L22",
+        "Llama 3.2": "README.md",
+        "RAG evaluation": "app/evaluation/evaluator.py",
+        "pytest": ".github/workflows/ci.yml"
       }
     },
     {
