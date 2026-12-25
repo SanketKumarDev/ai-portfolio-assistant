@@ -17,6 +17,7 @@
     "Implemented authenticated profiles, posts, comments and follows in DevConnect."
   ],
   "interview_answers": {
+    "Which projects use Python?": "Sanket AI and AskMyTechDocs are the two Python projects. Both use FastAPI. DevConnect uses JavaScript for both the React frontend and Node.js backend.",
     "How does he reduce hallucinations?": "In AskMyTechDocs, Sanket checks that answers include citations and validates their grounding against the retrieved documents.",
     "What is he learning?": "Sanket is exploring hybrid retrieval, vector search and tools for language models.",
     "Why should we hire Sanket?": "He can build an AI feature from document processing through to a web interface. AskMyTechDocs demonstrates retrieval and citation checks, Sanket AI demonstrates streaming and skill matching, and DevConnect shows full-stack development.",
@@ -26,7 +27,7 @@
   "projects": [
     {
       "name": "Sanket AI",
-      "description": "An interactive portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
+      "description": "A Python and FastAPI portfolio assistant that answers recruiter questions and matches job requirements to GitHub source files.",
       "github": "https://github.com/SanketKumarDev/ai-portfolio-assistant",
       "demo": "https://sanket-ai-zt8e.onrender.com/",
       "revision": "dc5c8137208447b5b13451d03702fa647b4bb8a2",
@@ -69,7 +70,7 @@
     },
     {
       "name": "AskMyTechDocs",
-      "description": "Answers questions about PDFs and text files using hybrid retrieval, reranking and citations to the source documents.",
+      "description": "A Python and FastAPI application that answers questions about PDFs and text files using hybrid retrieval, reranking and citations to the source documents.",
       "github": "https://github.com/SanketKumarDev/production-rag-document-qa",
       "revision": "0ea1bc69e6fd98997a6b83d47db5dc986833a725",
       "skills": {
@@ -116,7 +117,7 @@
     },
     {
       "name": "DevConnect",
-      "description": "A developer network with profiles, posts, likes, comments and a follow system. The frontend and backend use Vercel and Render.",
+      "description": "A developer network built with JavaScript for profiles, posts, likes, comments and follows. The React frontend runs on Vercel. The Node.js and Express API runs on Render and stores data in MongoDB.",
       "github": "https://github.com/SanketKumarDev/Dev-Connect",
       "demo": "https://dev-connect-six-sepia.vercel.app/",
       "revision": "f64c961790a74737c4034a816e9055285f486905",
