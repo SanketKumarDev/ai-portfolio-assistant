@@ -1,4 +1,5 @@
 const icons = {
+  award: '<circle cx="12" cy="9" r="7"/><path d="m9 9 2 2 4-4M7.5 14.5 6 22l6-3 6 3-1.5-7.5"/>',
   mail: '<rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 6 9 7 9-7"/>',
   phone: '<path d="M6 3h3l2 5-3 2q1.5 4.5 6 6l2-3 5 2v3q0 3-3 3A17 17 0 0 1 3 6q0-3 3-3Z"/>',
   calendar: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/>',

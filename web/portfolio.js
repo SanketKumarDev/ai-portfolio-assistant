@@ -144,6 +144,10 @@ function projectEvidence(data) {
 
 function followUps(message) {
   const group = el('div', '', 'follow-ups')
+  if (/\b(?:azure|certifications?|certified)\b/i.test(message.content)) {
+    const badge = document.querySelector('.azure-badge')
+    if (badge) group.append(external('Verify on Microsoft Learn', badge.href, 'learn.microsoft.com', 'secondary'))
+  }
   const previous = active.messages.at(-2)?.content || ''
   const add = (label, callback) => group.append(action(label, callback, 'secondary'))
   if (message.evidence?.role && !active.job) add('Add a job description', () => jobEditor(rolePrompt))

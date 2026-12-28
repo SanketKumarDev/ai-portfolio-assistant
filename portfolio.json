@@ -12,6 +12,10 @@
   "availability": "",
   "career_goals": "Sanket is looking for an entry-level AI Engineer or Generative AI Developer role. He is also open to full-stack roles that involve building AI applications.",
   "achievements": [
+    "Google Cloud - Architecting with Google Compute Engine Specialization, December 2020.",
+    "Google - Implement Load Balancing on Compute Engine skill badge, January 2025.",
+    "Microsoft - AI Skills Fest 2026 badge, June 2026.",
+    "Deloitte Australia - Data Analytics Job Simulation through Forage, February 2025. This was a learning exercise, not employment or an internship.",
     "Built Sanket AI to answer recruiter questions and link job requirements to specific files in his GitHub projects.",
     "Combined keyword and vector search in AskMyTechDocs and checked generated citations against retrieved passages.",
     "Implemented authenticated profiles, posts, comments and follows in DevConnect."
@@ -22,7 +26,7 @@
     "What is he learning?": "Sanket is exploring hybrid retrieval, vector search and tools for language models.",
     "Why should we hire Sanket?": "He can build an AI feature from document processing through to a web interface. AskMyTechDocs demonstrates retrieval and citation checks, Sanket AI demonstrates streaming and skill matching, and DevConnect shows full-stack development.",
     "How does Sanket AI work?": "The assistant sends structured résumé and portfolio data to a Groq-hosted model. FastAPI streams the answer, and Python matches skills to a maintained list of projects and source links. AskMyTechDocs is the separate project that uses RAG.",
-    "What cloud platforms has he used?": "Sanket deployed Sanket AI on Render and DevConnect on Vercel and Render. His résumé also lists AWS and GCP as skills. The projects listed here do not document a deployment on either service."
+    "What cloud platforms has he used?": "Sanket deployed Sanket AI on Render and DevConnect on Vercel and Render. His Azure certification, Azure Container Apps skills and Google Cloud training are separate from those deployments. AWS is listed as a skill. No Azure, AWS or GCP deployment is documented for these projects."
   },
   "projects": [
     {

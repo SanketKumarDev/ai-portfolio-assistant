@@ -1,5 +1,5 @@
 {
-  "source_sha256": "1161dd147be97d528d80aa2f0ab61b8ca041f00907cd985a6f148682b20a49a2",
+  "source_sha256": "087e8543289da92035e527193ed4ab7e549c0be7228085b43b65956f144327a3",
   "name": "Sanket Kumar",
   "skills": [
     "Python",
@@ -31,7 +31,9 @@
     "pytest",
     "CI/CD",
     "AWS",
-    "GCP"
+    "GCP",
+    "Microsoft Azure",
+    "Azure Container Apps"
   ],
   "ai_skills": [
     "Retrieval-Augmented Generation (RAG)",
@@ -56,5 +58,8 @@
     "Master of Computer Applications (MCA), Sona Devi University, 2023–2025, CGPA 7.0",
     "Bachelor of Commerce (B.Com), Yogoda Satsanga Mahavidyalaya, Ranchi University, 2016–2020"
   ],
-  "summary": "MCA graduate specializing in Generative AI and full-stack development. Built and deployed LLM-powered applications using Python, FastAPI, Groq and Ollama. Hands-on experience with retrieval-augmented generation (RAG), hybrid search, vector embeddings, reranking and response streaming. Experienced in building web applications with React, Node.js and MongoDB."
+  "certifications": [
+    "Microsoft Certified: Azure AI Cloud Developer Associate. Earned August 16, 2026, expires August 17, 2027. Assessed skills include containerized solutions, Azure data services for AI, security, monitoring and troubleshooting."
+  ],
+  "summary": "MCA graduate and Microsoft Certified Azure AI Cloud Developer Associate. Built a streaming portfolio assistant with Python and FastAPI and a document Q&A system with hybrid retrieval and a local LLM. Developed full-stack applications using React, Node.js and MongoDB."
 }

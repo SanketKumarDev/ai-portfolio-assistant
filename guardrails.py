@@ -50,7 +50,7 @@ _OTHER_TASK = re.compile(
 )
 _CAREER = re.compile(
     r"\b(?:skills?|projects?|work history|experience|internships?|background|education|portfolio|"
-    r"expertise|technical stack|tech stack|tools?|technologies|specialties|certifications?|strengths?|"
+    r"expertise|technical stack|tech stack|tools?|technologies|specialties|certifications?|certified|badges?|strengths?|"
     r"weaknesses|qualifications?|achievements?|accomplishments?|career|availability|notice period|"
     r"salary|compensation|contact|github|linkedin|repositories|repository|employment|degree|"
     r"resume|cv|job fit|role fit|requirements?|skill gaps?|hire him|hire sanket|work samples?|"

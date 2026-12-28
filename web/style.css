@@ -122,6 +122,11 @@ h1 span{color:var(--accent)}
 #prompts button:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 32%,var(--line));box-shadow:0 7px 18px #1148390c}
 #prompts button:hover>.icon{color:var(--accent)}
 .dark #prompts button>span{filter:brightness(.87) saturate(.85)}
+#prompts .certifications{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:6px 18px;flex-wrap:wrap;margin-top:4px}
+.azure-badge{font-size:13px;line-height:1.35;border-radius:10px;padding:8px 12px;background:var(--tint);color:var(--tint-ink);font-weight:620}
+#prompts .certifications button{font-size:13px;flex-direction:row;align-items:center;gap:5px;border:0;background:none;box-shadow:none;color:var(--accent);padding:8px 0}
+#prompts .certifications button>.icon{position:static;color:inherit}
+#prompts .certifications button:hover,.azure-badge:hover{text-decoration:underline;text-underline-offset:3px;transform:none}
 footer{font-size:12.5px;letter-spacing:.01em;color:var(--muted);text-align:center;flex:none;padding:16px 15px max(20px,env(safe-area-inset-bottom))}
 @media(min-width:861px){
   .collapsed #sidebar{display:none}
